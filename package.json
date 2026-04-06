@@ -1,0 +1,29 @@
+{
+  "name": "arrpc",
+  "version": "3.5.0",
+  "description": "Open Discord RPC server for atypical setups",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenAsar/arrpc.git"
+  },
+  "author": "OpenAsar",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/OpenAsar/arrpc/issues"
+  },
+  "homepage": "https://github.com/OpenAsar/arrpc#readme",
+  "dependencies": {
+    "koffi": "^2.12.0",
+    "ws": "^8.18.0"
+  },
+  "type": "module",
+  "bin": {
+    "arrpc": "src/index.js"
+  },
+  "packageManager": "pnpm@9.10.0+sha512.73a29afa36a0d092ece5271de5177ecbf8318d454ecd701343131b8ebc0c1a91c487da46ab77c8e596d6acf1461e3594ced4becedf8921b074fbd8653ed7051c",
+  "types": "./src/@types/server.d.ts"
+}
